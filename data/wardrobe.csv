@@ -1,0 +1,156 @@
+id,image_path,category,item_type,color,season,usage,available,dataset_season
+2292,images/tops/2292.jpg,tops,Tshirts,Black,Summer,Sports,True,Fall
+2269,images/tops/2269.jpg,tops,Tshirts,Green,Summer,Sports,True,Fall
+2265,images/tops/2265.jpg,tops,Tshirts,White,Summer,Sports,True,Fall
+6530,images/tops/6530.jpg,tops,Tshirts,Pink,Summer,Sports,True,Summer
+10003,images/tops/10003.jpg,tops,Tshirts,White,All,Sports,True,Fall
+2313,images/tops/2313.jpg,tops,Tshirts,Green,Summer,Sports,True,Fall
+22581,images/tops/22581.jpg,tops,Sweatshirts,Purple,Winter,Sports,True,Fall
+7504,images/tops/7504.jpg,tops,Tshirts,Pink,Summer,Sports,True,Summer
+25026,images/tops/25026.jpg,tops,Tshirts,Blue,Summer,Sports,True,Fall
+22609,images/tops/22609.jpg,tops,Sweatshirts,Pink,Winter,Casual,True,Fall
+5013,images/tops/5013.jpg,tops,Tops,White,Summer,Casual,True,Summer
+14722,images/tops/14722.jpg,tops,Shirts,Black,All,Casual,True,Fall
+18746,images/tops/18746.jpg,tops,Tops,Black,All,Casual,True,Fall
+20229,images/tops/20229.jpg,tops,Sweaters,Blue,Winter,Casual,True,Fall
+19585,images/tops/19585.jpg,tops,Tops,Blue,All,Casual,True,Summer
+20131,images/tops/20131.jpg,tops,Shirts,Pink,All,Casual,True,Fall
+20225,images/tops/20225.jpg,tops,Sweaters,Maroon,Winter,Casual,True,Fall
+52163,images/tops/52163.jpg,tops,Tops,Pink,Summer,Casual,True,Summer
+4979,images/tops/4979.jpg,tops,Tops,Red,Summer,Casual,True,Summer
+20091,images/tops/20091.jpg,tops,Sweaters,Grey,Winter,Casual,True,Summer
+16146,images/tops/16146.jpg,tops,Tops,Grey,Summer,Casual,True,Fall
+27446,images/tops/27446.jpg,tops,Tshirts,Green,Summer,Casual,True,Winter
+5006,images/tops/5006.jpg,tops,Tops,Pink,Summer,Casual,True,Summer
+27881,images/tops/27881.jpg,tops,Shirts,Beige,All,Casual,True,Summer
+41763,images/tops/41763.jpg,tops,Tops,Beige,Summer,Casual,True,Summer
+27882,images/tops/27882.jpg,tops,Shirts,Olive,All,Casual,True,Summer
+14582,images/tops/14582.jpg,tops,Sweaters,Black,All,Casual,True,Fall
+43304,images/tops/43304.jpg,tops,Shirts,White,Summer,Casual,True,Summer
+24952,images/tops/24952.jpg,tops,Tshirts,White,Summer,Casual,True,Summer
+38626,images/tops/38626.jpg,tops,Tshirts,Pink,Summer,Casual,True,Summer
+2120,images/tops/2120.jpg,tops,Tops,Navy Blue,Summer,Casual,True,Winter
+2557,images/tops/2557.jpg,tops,Tshirts,Black,Summer,Casual,True,Summer
+2916,images/tops/2916.jpg,tops,Tops,Yellow,Summer,Casual,True,Fall
+26366,images/tops/26366.jpg,tops,Shirts,Pink,All,Formal,True,Summer
+18763,images/tops/18763.jpg,tops,Shirts,White,All,Formal,True,Fall
+39726,images/tops/39726.jpg,tops,Shirts,White,All,Formal,True,Summer
+32392,images/tops/32392.jpg,tops,Shirts,Grey,All,Formal,True,Summer
+18885,images/tops/18885.jpg,tops,Shirts,Black,All,Formal,True,Fall
+18889,images/tops/18889.jpg,tops,Shirts,Blue,All,Formal,True,Fall
+32930,images/tops/32930.jpg,tops,Shirts,Navy Blue,All,Formal,True,Summer
+18891,images/tops/18891.jpg,tops,Shirts,Grey,All,Formal,True,Fall
+32391,images/tops/32391.jpg,tops,Shirts,Blue,All,Formal,True,Summer
+32397,images/tops/32397.jpg,tops,Shirts,Pink,All,Formal,True,Summer
+5804,images/bottoms/5804.jpg,bottoms,Jeans,Blue,All,Casual,True,Summer
+9141,images/bottoms/9141.jpg,bottoms,Jeans,Blue,All,Casual,True,Summer
+11303,images/bottoms/11303.jpg,bottoms,Jeans,Blue,All,Casual,True,Fall
+48500,images/bottoms/48500.jpg,bottoms,Jeans,Blue,All,Casual,True,Winter
+51586,images/bottoms/51586.jpg,bottoms,Jeans,Blue,All,Casual,True,Summer
+27020,images/bottoms/27020.jpg,bottoms,Jeans,Navy Blue,All,Casual,True,Summer
+50949,images/bottoms/50949.jpg,bottoms,Jeans,Black,All,Casual,True,Summer
+27015,images/bottoms/27015.jpg,bottoms,Jeans,White,All,Casual,True,Summer
+27025,images/bottoms/27025.jpg,bottoms,Jeans,Pink,All,Casual,True,Summer
+11244,images/bottoms/11244.jpg,bottoms,Jeans,Blue,All,Casual,True,Fall
+57094,images/bottoms/57094.jpg,bottoms,Shorts,Grey,Summer,Casual,True,Summer
+57095,images/bottoms/57095.jpg,bottoms,Shorts,Black,Summer,Casual,True,Summer
+12848,images/bottoms/12848.jpg,bottoms,Skirts,Purple,Summer,Casual,True,Fall
+10654,images/bottoms/10654.jpg,bottoms,Skirts,Blue,Summer,Casual,True,Fall
+8497,images/bottoms/8497.jpg,bottoms,Skirts,Cream,Summer,Casual,True,Fall
+13304,images/bottoms/13304.jpg,bottoms,Skirts,Red,Summer,Casual,True,Fall
+9995,images/bottoms/9995.jpg,bottoms,Skirts,Pink,Summer,Casual,True,Summer
+10351,images/bottoms/10351.jpg,bottoms,Skirts,Grey,All,Casual,True,Fall
+10000,images/bottoms/10000.jpg,bottoms,Skirts,White,Summer,Casual,True,Summer
+44667,images/bottoms/44667.jpg,bottoms,Trousers,Black,All,Casual,True,Summer
+44666,images/bottoms/44666.jpg,bottoms,Trousers,Brown,All,Casual,True,Summer
+27906,images/bottoms/27906.jpg,bottoms,Trousers,Beige,All,Casual,True,Summer
+32586,images/bottoms/32586.jpg,bottoms,Trousers,Brown,All,Casual,True,Summer
+39765,images/bottoms/39765.jpg,bottoms,Trousers,Olive,All,Casual,True,Summer
+18712,images/bottoms/18712.jpg,bottoms,Skirts,Black,All,Formal,True,Fall
+26364,images/bottoms/26364.jpg,bottoms,Skirts,Grey,All,Formal,True,Summer
+34503,images/bottoms/34503.jpg,bottoms,Trousers,Grey,All,Formal,True,Summer
+40432,images/bottoms/40432.jpg,bottoms,Skirts,Black,All,Formal,True,Summer
+27919,images/bottoms/27919.jpg,bottoms,Trousers,Brown,All,Formal,True,Summer
+27904,images/bottoms/27904.jpg,bottoms,Trousers,Grey,All,Formal,True,Summer
+27918,images/bottoms/27918.jpg,bottoms,Trousers,Grey,All,Formal,True,Summer
+27903,images/bottoms/27903.jpg,bottoms,Trousers,Beige,All,Formal,True,Summer
+27920,images/bottoms/27920.jpg,bottoms,Trousers,Black,All,Formal,True,Summer
+32404,images/bottoms/32404.jpg,bottoms,Trousers,Black,All,Formal,True,Summer
+7560,images/bottoms/7560.jpg,bottoms,Track Pants,Grey,All,Sports,True,Summer
+10714,images/bottoms/10714.jpg,bottoms,Track Pants,Black,All,Sports,True,Summer
+7487,images/bottoms/7487.jpg,bottoms,Track Pants,Black,All,Sports,True,Summer
+6532,images/bottoms/6532.jpg,bottoms,Skirts,Pink,Summer,Sports,True,Summer
+7491,images/bottoms/7491.jpg,bottoms,Shorts,Pink,Summer,Sports,True,Summer
+15340,images/bottoms/15340.jpg,bottoms,Shorts,Black,Summer,Sports,True,Fall
+31454,images/bottoms/31454.jpg,bottoms,Skirts,Black,Summer,Sports,True,Summer
+4774,images/bottoms/4774.jpg,bottoms,Track Pants,Pink,All,Sports,True,Summer
+7486,images/bottoms/7486.jpg,bottoms,Track Pants,Navy Blue,All,Sports,True,Summer
+30617,images/bottoms/30617.jpg,bottoms,Track Pants,Grey,All,Sports,True,Summer
+19330,images/outerwear/19330.jpg,outerwear,Jackets,Black,Winter,Casual,True,Fall
+19332,images/outerwear/19332.jpg,outerwear,Jackets,Black,Winter,Casual,True,Fall
+8477,images/outerwear/8477.jpg,outerwear,Jackets,Blue,All,Casual,True,Fall
+6880,images/outerwear/6880.jpg,outerwear,Jackets,Black,Winter,Casual,True,Summer
+8478,images/outerwear/8478.jpg,outerwear,Jackets,Blue,All,Casual,True,Fall
+17912,images/outerwear/17912.jpg,outerwear,Jackets,Cream,Winter,Casual,True,Fall
+6889,images/outerwear/6889.jpg,outerwear,Jackets,Cream,Winter,Casual,True,Summer
+6877,images/outerwear/6877.jpg,outerwear,Jackets,Pink,All,Casual,True,Summer
+8785,images/outerwear/8785.jpg,outerwear,Jackets,Pink,Winter,Sports,True,Fall
+1610,images/outerwear/1610.jpg,outerwear,Jackets,Navy Blue,Winter,Sports,True,Summer
+19012,images/outerwear/19012.jpg,outerwear,Jackets,Pink,Winter,Sports,True,Summer
+15039,images/outerwear/15039.jpg,outerwear,Jackets,Purple,All,Sports,True,Fall
+19004,images/outerwear/19004.jpg,outerwear,Jackets,Red,Winter,Sports,True,Summer
+19009,images/outerwear/19009.jpg,outerwear,Jackets,White,Winter,Sports,True,Summer
+12807,images/outerwear/12807.jpg,outerwear,Jackets,Pink,All,Sports,True,Fall
+25025,images/outerwear/25025.jpg,outerwear,Jackets,Purple,All,Sports,True,Fall
+10777,images/outerwear/10777.jpg,outerwear,Jackets,Purple,All,Sports,True,Summer
+13995,images/outerwear/13995.jpg,outerwear,Jackets,Blue,Winter,Sports,True,Fall
+13996,images/outerwear/13996.jpg,outerwear,Jackets,Black,Winter,Sports,True,Fall
+27845,images/outerwear/27845.jpg,outerwear,Blazers,Black,All,Formal,True,Summer
+27846,images/outerwear/27846.jpg,outerwear,Blazers,Charcoal,All,Formal,True,Summer
+19342,images/outerwear/19342.jpg,outerwear,Blazers,Black,All,Formal,True,Fall
+6886,images/outerwear/6886.jpg,outerwear,Blazers,Charcoal,All,Formal,True,Summer
+12421,images/footwear/12421.jpg,footwear,Casual Shoes,Beige,Winter,Casual,True,Fall
+59315,images/footwear/59315.jpg,footwear,Casual Shoes,Beige,All,Casual,True,Fall
+4077,images/footwear/4077.jpg,footwear,Casual Shoes,Black,All,Casual,True,Summer
+6373,images/footwear/6373.jpg,footwear,Casual Shoes,Black,All,Casual,True,Summer
+15263,images/footwear/15263.jpg,footwear,Casual Shoes,Black,All,Casual,True,Fall
+15495,images/footwear/15495.jpg,footwear,Heels,Black,Winter,Casual,True,Fall
+18545,images/footwear/18545.jpg,footwear,Heels,Black,All,Casual,True,Winter
+15255,images/footwear/15255.jpg,footwear,Casual Shoes,White,All,Casual,True,Fall
+56946,images/footwear/56946.jpg,footwear,Heels,Gold,Summer,Casual,True,Winter
+13033,images/footwear/13033.jpg,footwear,Heels,Black,All,Casual,True,Winter
+11516,images/footwear/11516.jpg,footwear,Heels,Black,All,Casual,True,Winter
+37972,images/footwear/37972.jpg,footwear,Flats,Navy Blue,All,Casual,True,Fall
+14376,images/footwear/14376.jpg,footwear,Flats,Black,All,Casual,True,Winter
+17005,images/footwear/17005.jpg,footwear,Heels,Black,Summer,Casual,True,Winter
+13533,images/footwear/13533.jpg,footwear,Casual Shoes,Pink,All,Casual,True,Fall
+17001,images/footwear/17001.jpg,footwear,Heels,Purple,Summer,Casual,True,Winter
+42268,images/footwear/42268.jpg,footwear,Casual Shoes,Red,All,Casual,True,Summer
+26459,images/footwear/26459.jpg,footwear,Casual Shoes,White,All,Casual,True,Summer
+33765,images/footwear/33765.jpg,footwear,Casual Shoes,White,All,Casual,True,Summer
+33537,images/footwear/33537.jpg,footwear,Flats,Brown,All,Casual,True,Summer
+15496,images/footwear/15496.jpg,footwear,Heels,Blue,Winter,Casual,True,Fall
+15494,images/footwear/15494.jpg,footwear,Heels,Red,All,Casual,True,Spring
+54114,images/footwear/54114.jpg,footwear,Sandals,Gold,Summer,Casual,True,Winter
+13280,images/footwear/13280.jpg,footwear,Sandals,Multi,Summer,Casual,True,Winter
+13548,images/footwear/13548.jpg,footwear,Sandals,Green,Summer,Casual,True,Spring
+34068,images/footwear/34068.jpg,footwear,Heels,Black,All,Formal,True,Fall
+15491,images/footwear/15491.jpg,footwear,Heels,Nude,All,Formal,True,Spring
+34456,images/footwear/34456.jpg,footwear,Heels,Brown,All,Formal,True,Winter
+59018,images/footwear/59018.jpg,footwear,Heels,Black,All,Formal,True,Winter
+34075,images/footwear/34075.jpg,footwear,Flats,Off White,All,Formal,True,Fall
+34458,images/footwear/34458.jpg,footwear,Heels,Black,All,Formal,True,Winter
+26656,images/footwear/26656.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+4485,images/footwear/4485.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+4175,images/footwear/4175.jpg,footwear,Sports Shoes,Grey,All,Sports,True,Summer
+4580,images/footwear/4580.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+6674,images/footwear/6674.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+8306,images/footwear/8306.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+9108,images/footwear/9108.jpg,footwear,Sports Shoes,Black,All,Sports,True,Fall
+12713,images/footwear/12713.jpg,footwear,Sports Shoes,Black,All,Sports,True,Fall
+13971,images/footwear/13971.jpg,footwear,Sports Shoes,Black,All,Sports,True,Fall
+8072,images/footwear/8072.jpg,footwear,Sports Shoes,Grey,All,Sports,True,Fall
+3163,images/footwear/3163.jpg,footwear,Sports Shoes,White,All,Sports,True,Fall
+4570,images/footwear/4570.jpg,footwear,Sports Shoes,Black,All,Sports,True,Summer
+24629,images/footwear/24629.jpg,footwear,Sports Shoes,White,All,Sports,True,Fall
+22728,images/footwear/22728.jpg,footwear,Sports Shoes,White,All,Sports,True,Fall
