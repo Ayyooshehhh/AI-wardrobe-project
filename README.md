@@ -2,7 +2,7 @@
 
 AI Wardrobe recognises clothes from photos, finds similar garments and plans seven days of outfits from the clothes the user already owns.
 
-**Status:** Phase 1 (requirements and design) and Phase 2 (dataset) are ready. The classifier, similarity search, outfit planner and app come next.
+**Status:** Phase 1 (requirements and design), Phase 2 (dataset) and the classifier are ready. The similarity search, outfit planner and app come next.
 
 ## Team
 
@@ -20,7 +20,10 @@ AI Wardrobe recognises clothes from photos, finds similar garments and plans sev
 | Path | Contents |
 | --- | --- |
 | `docs/` | Phase 1 document: requirements, user stories, wireframes and AI pipeline |
-| `notebooks/` | Dataset notebook: loading, selection, cropping, label corrections and test set |
+| `Pattern_Recognition.ipynb` | Dataset notebook: loading, selection, cropping, label corrections and test set |
+| `classifier.ipynb` | Classification notebook with the evaluation |
+| `classifier.py` | Function that predicts the category of one photo |
+| `classifier_results.csv`, `confusion_matrix.png`, `misclassified.png` | Classification results |
 | `data/wardrobe.csv` | Labels of the 155 wardrobe garments |
 | `data/test_labels.csv` | Correct answers for the 232 test photos |
 | `data/images/` | Cropped photos of the 155 wardrobe garments |
@@ -105,11 +108,18 @@ Use the `category` column to measure accuracy. The `item_type` column is less re
 
 ## How to rebuild the dataset
 
-1. Open the notebook in `notebooks/` with Google Colab.
+1. Open `Pattern_Recognition.ipynb` with Google Colab.
 2. Run the cells from top to bottom and allow access to Google Drive.
 3. The photos and tables are saved in `MyDrive/AI_Wardrobe`.
 
 The notebook installs `datasets`. The other libraries it uses (`transformers`, `torch`, `pandas`, `scipy`, `Pillow` and `matplotlib`) are already in Colab.
+
+## Models
+
+| Task | Model | Why |
+| --- | --- | --- |
+| Garment cropping | [SegFormer clothes](https://huggingface.co/mattmdjaga/segformer_b2_clothes) | Finds the garment in photos that show a person |
+| Classification | [FashionCLIP](https://huggingface.co/patrickjohncyh/fashion-clip) | Made for fashion photos and needs no training |
 
 ## Run the app
 
@@ -119,9 +129,22 @@ TODO: add after the app is built.
 
 | Part | Measure | Result |
 | --- | --- | --- |
-| Classification | Accuracy, precision and recall per category | TODO |
+| Classification | Accuracy on 232 test photos | 95.7% (222 correct) |
 | Similarity | Precision@5 | TODO |
 | Outfits | Valid plans and comparison with the baseline | TODO |
+
+### Classification details
+
+| Category | Precision | Recall |
+| --- | --- | --- |
+| Tops | 0.931 | 0.931 |
+| Bottoms | 0.968 | 1.000 |
+| Outerwear | 0.923 | 0.889 |
+| Footwear | 1.000 | 1.000 |
+
+All 10 errors involve outerwear, for example hoodies predicted as jackets. The model can be wrong with high confidence, so the user can always correct the category.
+
+![Confusion matrix](confusion_matrix.png)
 
 ## Screenshots
 
