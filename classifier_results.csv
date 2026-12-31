@@ -1,0 +1,233 @@
+id,image_path,category,item_type,color,gender,predicted,confidence
+6209,test_images/6209.jpg,tops,Tshirts,White,Men,tops,0.999
+4908,test_images/4908.jpg,tops,Tops,Red,Women,tops,0.999
+23952,test_images/23952.jpg,tops,Sweaters,Blue,Men,tops,1.0
+44588,test_images/44588.jpg,tops,Shirts,White,Men,tops,1.0
+21426,test_images/21426.jpg,tops,Tshirts,Pink,Women,tops,0.998
+24303,test_images/24303.jpg,tops,Sweatshirts,Charcoal,Men,tops,1.0
+10598,test_images/10598.jpg,tops,Shirts,Blue,Women,tops,0.976
+20209,test_images/20209.jpg,tops,Sweatshirts,Purple,Women,tops,0.916
+11093,test_images/11093.jpg,tops,Sweaters,White,Women,outerwear,0.992
+6609,test_images/6609.jpg,tops,Tops,White,Men,tops,1.0
+10691,test_images/10691.jpg,tops,Tshirts,Green,Men,tops,1.0
+20215,test_images/20215.jpg,tops,Sweaters,Blue,Men,tops,1.0
+28473,test_images/28473.jpg,tops,Tops,Turquoise Blue,Women,tops,1.0
+11695,test_images/11695.jpg,tops,Shirts,Purple,Men,tops,1.0
+13158,test_images/13158.jpg,tops,Tshirts,Pink,Women,tops,0.998
+20337,test_images/20337.jpg,tops,Sweatshirts,Red,Men,tops,0.912
+20129,test_images/20129.jpg,tops,Shirts,Purple,Women,tops,0.971
+15027,test_images/15027.jpg,tops,Sweatshirts,Pink,Women,outerwear,0.687
+20299,test_images/20299.jpg,tops,Sweaters,Blue,Women,tops,0.997
+57118,test_images/57118.jpg,tops,Tops,Peach,Women,tops,0.994
+59301,test_images/59301.jpg,tops,Shirts,Olive,Men,tops,1.0
+43497,test_images/43497.jpg,tops,Tshirts,Grey,Men,tops,1.0
+13831,test_images/13831.jpg,tops,Sweaters,Maroon,Men,tops,0.998
+19008,test_images/19008.jpg,tops,Tshirts,Black,Women,tops,0.999
+13800,test_images/13800.jpg,tops,Sweatshirts,Grey,Men,tops,0.998
+18757,test_images/18757.jpg,tops,Shirts,White,Women,tops,0.843
+18727,test_images/18727.jpg,tops,Sweaters,Navy Blue,Women,tops,0.586
+19003,test_images/19003.jpg,tops,Sweatshirts,Red,Women,outerwear,0.823
+10436,test_images/10436.jpg,tops,Tshirts,Pink,Men,tops,0.998
+33296,test_images/33296.jpg,tops,Shirts,Navy Blue,Men,tops,0.997
+11359,test_images/11359.jpg,tops,Tshirts,Grey,Women,tops,1.0
+44649,test_images/44649.jpg,tops,Tops,Off White,Women,tops,0.997
+16661,test_images/16661.jpg,tops,Sweaters,Black,Men,tops,0.996
+20193,test_images/20193.jpg,tops,Sweatshirts,Grey,Men,tops,0.983
+44675,test_images/44675.jpg,tops,Shirts,Yellow,Women,tops,0.989
+11433,test_images/11433.jpg,tops,Sweaters,Mauve,Women,tops,0.999
+27171,test_images/27171.jpg,tops,Shirts,White,Men,tops,0.998
+6584,test_images/6584.jpg,tops,Tshirts,Green,Men,tops,1.0
+33218,test_images/33218.jpg,tops,Tops,Multi,Women,tops,0.991
+53119,test_images/53119.jpg,tops,Tshirts,Orange,Women,tops,0.997
+19526,test_images/19526.jpg,tops,Sweaters,Black,Men,tops,0.999
+12806,test_images/12806.jpg,tops,Sweatshirts,Grey,Men,tops,0.925
+21155,test_images/21155.jpg,tops,Shirts,Green,Women,tops,0.996
+21134,test_images/21134.jpg,tops,Sweaters,Grey,Women,tops,0.997
+10490,test_images/10490.jpg,tops,Shirts,Navy Blue,Men,tops,1.0
+19168,test_images/19168.jpg,tops,Tshirts,Grey,Men,tops,1.0
+40385,test_images/40385.jpg,tops,Tops,Yellow,Women,tops,1.0
+57164,test_images/57164.jpg,tops,Tshirts,Black,Women,tops,0.923
+11073,test_images/11073.jpg,tops,Sweaters,Black,Men,tops,0.999
+20033,test_images/20033.jpg,tops,Shirts,Lavender,Women,tops,1.0
+15586,test_images/15586.jpg,tops,Sweatshirts,Green,Men,tops,0.993
+20300,test_images/20300.jpg,tops,Sweaters,Maroon,Women,tops,0.992
+15026,test_images/15026.jpg,tops,Sweatshirts,Purple,Women,outerwear,0.618
+13731,test_images/13731.jpg,tops,Shirts,Purple,Men,tops,0.998
+6614,test_images/6614.jpg,tops,Tshirts,Beige,Men,tops,0.999
+24549,test_images/24549.jpg,tops,Tops,Black,Women,tops,0.996
+6032,test_images/6032.jpg,tops,Tshirts,Navy Blue,Women,tops,0.964
+10568,test_images/10568.jpg,tops,Sweaters,Navy Blue,Men,tops,0.981
+14699,test_images/14699.jpg,bottoms,Trousers,Black,Men,bottoms,1.0
+32420,test_images/32420.jpg,bottoms,Shorts,Black,Men,bottoms,0.996
+17930,test_images/17930.jpg,bottoms,Track Pants,Black,Women,bottoms,1.0
+57074,test_images/57074.jpg,bottoms,Jeans,Black,Women,bottoms,1.0
+16519,test_images/16519.jpg,bottoms,Jeans,Black,Men,bottoms,0.999
+7767,test_images/7767.jpg,bottoms,Track Pants,Black,Men,bottoms,0.967
+57084,test_images/57084.jpg,bottoms,Skirts,Blue,Women,bottoms,1.0
+27922,test_images/27922.jpg,bottoms,Trousers,Olive,Women,bottoms,1.0
+26990,test_images/26990.jpg,bottoms,Shorts,Blue,Women,bottoms,1.0
+16798,test_images/16798.jpg,bottoms,Trousers,Black,Men,bottoms,1.0
+32635,test_images/32635.jpg,bottoms,Track Pants,Black,Women,bottoms,1.0
+51475,test_images/51475.jpg,bottoms,Jeans,Blue,Men,bottoms,1.0
+32426,test_images/32426.jpg,bottoms,Shorts,White,Men,bottoms,0.991
+26996,test_images/26996.jpg,bottoms,Jeans,Black,Women,bottoms,1.0
+9967,test_images/9967.jpg,bottoms,Track Pants,Black,Men,bottoms,0.996
+27199,test_images/27199.jpg,bottoms,Skirts,Grey,Women,bottoms,0.997
+39764,test_images/39764.jpg,bottoms,Trousers,Navy Blue,Women,bottoms,1.0
+28463,test_images/28463.jpg,bottoms,Shorts,Black,Women,bottoms,1.0
+8882,test_images/8882.jpg,bottoms,Trousers,Navy Blue,Men,bottoms,1.0
+6522,test_images/6522.jpg,bottoms,Shorts,White,Men,bottoms,0.982
+9777,test_images/9777.jpg,bottoms,Track Pants,Black,Men,bottoms,0.999
+11315,test_images/11315.jpg,bottoms,Jeans,Blue,Women,bottoms,1.0
+12751,test_images/12751.jpg,bottoms,Jeans,Blue,Men,bottoms,1.0
+17993,test_images/17993.jpg,bottoms,Track Pants,Grey,Women,bottoms,0.999
+5004,test_images/5004.jpg,bottoms,Skirts,Blue,Women,bottoms,1.0
+10661,test_images/10661.jpg,bottoms,Shorts,Blue,Women,bottoms,1.0
+30917,test_images/30917.jpg,bottoms,Trousers,Black,Women,bottoms,1.0
+11268,test_images/11268.jpg,bottoms,Trousers,Cream,Men,bottoms,0.989
+53776,test_images/53776.jpg,bottoms,Shorts,Green,Men,bottoms,0.996
+28520,test_images/28520.jpg,bottoms,Track Pants,Grey,Men,bottoms,0.999
+52557,test_images/52557.jpg,bottoms,Jeans,Blue,Women,bottoms,1.0
+28790,test_images/28790.jpg,bottoms,Jeans,Blue,Men,bottoms,0.999
+4775,test_images/4775.jpg,bottoms,Track Pants,Black,Women,bottoms,0.998
+26863,test_images/26863.jpg,bottoms,Skirts,Navy Blue,Women,bottoms,1.0
+2579,test_images/2579.jpg,bottoms,Shorts,Blue,Women,bottoms,1.0
+48099,test_images/48099.jpg,bottoms,Trousers,Brown,Women,bottoms,1.0
+8843,test_images/8843.jpg,bottoms,Trousers,Beige,Men,bottoms,0.999
+27215,test_images/27215.jpg,bottoms,Shorts,Blue,Men,bottoms,0.999
+7192,test_images/7192.jpg,bottoms,Jeans,Brown,Women,bottoms,1.0
+7136,test_images/7136.jpg,bottoms,Track Pants,Green,Men,bottoms,1.0
+9903,test_images/9903.jpg,bottoms,Jeans,Blue,Men,bottoms,0.998
+53743,test_images/53743.jpg,bottoms,Track Pants,Black,Women,bottoms,1.0
+47658,test_images/47658.jpg,bottoms,Skirts,Purple,Women,bottoms,0.999
+30636,test_images/30636.jpg,bottoms,Shorts,Blue,Women,bottoms,0.998
+27915,test_images/27915.jpg,bottoms,Trousers,Black,Women,bottoms,1.0
+26843,test_images/26843.jpg,bottoms,Trousers,Grey,Men,bottoms,1.0
+2192,test_images/2192.jpg,bottoms,Shorts,White,Men,bottoms,0.973
+7537,test_images/7537.jpg,bottoms,Track Pants,Grey,Men,bottoms,0.994
+44931,test_images/44931.jpg,bottoms,Jeans,Blue,Men,bottoms,0.997
+7186,test_images/7186.jpg,bottoms,Jeans,Blue,Women,bottoms,1.0
+3908,test_images/3908.jpg,bottoms,Track Pants,Blue,Women,bottoms,1.0
+43520,test_images/43520.jpg,bottoms,Skirts,Navy Blue,Women,bottoms,1.0
+58491,test_images/58491.jpg,bottoms,Shorts,Olive,Women,bottoms,1.0
+41163,test_images/41163.jpg,bottoms,Trousers,Khaki,Women,bottoms,1.0
+15610,test_images/15610.jpg,bottoms,Shorts,Black,Men,bottoms,0.994
+17577,test_images/17577.jpg,bottoms,Trousers,Grey,Men,bottoms,0.998
+9776,test_images/9776.jpg,bottoms,Track Pants,Grey,Men,bottoms,0.999
+48384,test_images/48384.jpg,bottoms,Jeans,Blue,Men,bottoms,0.999
+50963,test_images/50963.jpg,bottoms,Jeans,Blue,Women,bottoms,1.0
+7182,test_images/7182.jpg,bottoms,Jeans,Blue,Women,bottoms,1.0
+31729,test_images/31729.jpg,outerwear,Blazers,Blue,Men,outerwear,0.976
+46412,test_images/46412.jpg,outerwear,Jackets,White,Men,outerwear,0.96
+57062,test_images/57062.jpg,outerwear,Jackets,Blue,Women,tops,0.771
+59102,test_images/59102.jpg,outerwear,Rain Jacket,Black,Men,outerwear,0.992
+19394,test_images/19394.jpg,outerwear,Jackets,Blue,Men,outerwear,0.93
+12533,test_images/12533.jpg,outerwear,Jackets,Purple,Women,outerwear,0.993
+31743,test_images/31743.jpg,outerwear,Blazers,Olive,Men,outerwear,0.997
+59103,test_images/59103.jpg,outerwear,Rain Jacket,Olive,Men,outerwear,1.0
+32618,test_images/32618.jpg,outerwear,Jackets,Black,Men,outerwear,0.999
+57063,test_images/57063.jpg,outerwear,Jackets,White,Women,outerwear,0.996
+31742,test_images/31742.jpg,outerwear,Blazers,Black,Men,outerwear,0.991
+51331,test_images/51331.jpg,outerwear,Rain Jacket,Black,Men,outerwear,1.0
+19855,test_images/19855.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,1.0
+57067,test_images/57067.jpg,outerwear,Jackets,Green,Women,outerwear,0.716
+31733,test_images/31733.jpg,outerwear,Blazers,Black,Men,outerwear,0.995
+59104,test_images/59104.jpg,outerwear,Rain Jacket,Brown,Men,outerwear,1.0
+17897,test_images/17897.jpg,outerwear,Jackets,Black,Men,outerwear,1.0
+19331,test_images/19331.jpg,outerwear,Jackets,Navy Blue,Women,outerwear,1.0
+31732,test_images/31732.jpg,outerwear,Blazers,Brown,Men,outerwear,0.99
+58526,test_images/58526.jpg,outerwear,Rain Jacket,Blue,Men,outerwear,1.0
+59122,test_images/59122.jpg,outerwear,Jackets,Grey,Men,outerwear,1.0
+57064,test_images/57064.jpg,outerwear,Jackets,Black,Women,outerwear,0.9
+59105,test_images/59105.jpg,outerwear,Rain Jacket,Blue,Men,outerwear,1.0
+16190,test_images/16190.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,0.989
+46121,test_images/46121.jpg,outerwear,Jackets,Black,Women,outerwear,1.0
+17154,test_images/17154.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,1.0
+59121,test_images/59121.jpg,outerwear,Jackets,Black,Men,outerwear,1.0
+18961,test_images/18961.jpg,outerwear,Jackets,Grey,Women,outerwear,0.855
+6504,test_images/6504.jpg,outerwear,Jackets,Blue,Men,outerwear,1.0
+19241,test_images/19241.jpg,outerwear,Jackets,Black,Men,outerwear,0.979
+22314,test_images/22314.jpg,outerwear,Jackets,Black,Women,outerwear,0.999
+15006,test_images/15006.jpg,outerwear,Jackets,White,Men,outerwear,0.959
+6887,test_images/6887.jpg,outerwear,Jackets,Blue,Women,bottoms,0.917
+1622,test_images/1622.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,0.999
+6501,test_images/6501.jpg,outerwear,Jackets,White,Men,outerwear,0.751
+57068,test_images/57068.jpg,outerwear,Jackets,Blue,Women,bottoms,0.587
+18518,test_images/18518.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,0.938
+43673,test_images/43673.jpg,outerwear,Jackets,Blue,Women,tops,0.607
+13240,test_images/13240.jpg,outerwear,Jackets,White,Men,outerwear,0.756
+6878,test_images/6878.jpg,outerwear,Jackets,Blue,Women,outerwear,0.999
+59128,test_images/59128.jpg,outerwear,Jackets,Olive,Men,outerwear,1.0
+1611,test_images/1611.jpg,outerwear,Jackets,Black,Women,outerwear,1.0
+15012,test_images/15012.jpg,outerwear,Jackets,Blue,Men,outerwear,1.0
+17911,test_images/17911.jpg,outerwear,Jackets,Black,Women,outerwear,1.0
+15020,test_images/15020.jpg,outerwear,Jackets,Maroon,Men,outerwear,0.996
+20377,test_images/20377.jpg,outerwear,Jackets,Pink,Women,outerwear,0.995
+20793,test_images/20793.jpg,outerwear,Jackets,Beige,Men,outerwear,0.997
+20208,test_images/20208.jpg,outerwear,Jackets,Purple,Women,tops,0.976
+17153,test_images/17153.jpg,outerwear,Jackets,Khaki,Men,outerwear,0.998
+18520,test_images/18520.jpg,outerwear,Jackets,Black,Women,outerwear,0.941
+17898,test_images/17898.jpg,outerwear,Jackets,Grey,Men,outerwear,1.0
+57069,test_images/57069.jpg,outerwear,Jackets,Charcoal,Women,tops,0.959
+6478,test_images/6478.jpg,outerwear,Jackets,Grey,Men,outerwear,0.953
+59115,test_images/59115.jpg,outerwear,Jackets,Navy Blue,Men,outerwear,0.999
+28598,test_images/28598.jpg,footwear,Sports Shoes,White,Men,footwear,0.997
+59326,test_images/59326.jpg,footwear,Casual Shoes,Black,Women,footwear,0.999
+12856,test_images/12856.jpg,footwear,Casual Shoes,Black,Men,footwear,1.0
+47596,test_images/47596.jpg,footwear,Heels,White,Women,footwear,1.0
+26176,test_images/26176.jpg,footwear,Flats,Gold,Women,footwear,1.0
+34534,test_images/34534.jpg,footwear,Formal Shoes,Brown,Men,footwear,1.0
+34526,test_images/34526.jpg,footwear,Sandals,Brown,Men,footwear,1.0
+13727,test_images/13727.jpg,footwear,Sports Shoes,Silver,Women,footwear,0.997
+2633,test_images/2633.jpg,footwear,Heels,Black,Men,footwear,1.0
+43957,test_images/43957.jpg,footwear,Sandals,Grey,Women,footwear,1.0
+49352,test_images/49352.jpg,footwear,Casual Shoes,Black,Men,footwear,0.968
+4342,test_images/4342.jpg,footwear,Sports Shoes,Black,Men,footwear,0.99
+45343,test_images/45343.jpg,footwear,Heels,Multi,Women,footwear,1.0
+13366,test_images/13366.jpg,footwear,Casual Shoes,Brown,Women,footwear,1.0
+47586,test_images/47586.jpg,footwear,Flats,Brown,Women,footwear,1.0
+23244,test_images/23244.jpg,footwear,Formal Shoes,Black,Men,footwear,0.999
+42148,test_images/42148.jpg,footwear,Sports Shoes,White,Women,footwear,0.997
+11918,test_images/11918.jpg,footwear,Sandals,Black,Men,footwear,1.0
+8574,test_images/8574.jpg,footwear,Sandals,Pink,Women,footwear,1.0
+49502,test_images/49502.jpg,footwear,Casual Shoes,Brown,Men,footwear,0.999
+4994,test_images/4994.jpg,footwear,Sports Shoes,Black,Men,footwear,0.999
+26172,test_images/26172.jpg,footwear,Flats,Silver,Women,footwear,1.0
+55647,test_images/55647.jpg,footwear,Heels,Turquoise Blue,Women,footwear,1.0
+18407,test_images/18407.jpg,footwear,Casual Shoes,White,Women,footwear,0.999
+45622,test_images/45622.jpg,footwear,Formal Shoes,Black,Men,footwear,1.0
+16975,test_images/16975.jpg,footwear,Sandals,Grey,Men,footwear,1.0
+5594,test_images/5594.jpg,footwear,Sports Shoes,White,Women,footwear,0.994
+3551,test_images/3551.jpg,footwear,Casual Shoes,Brown,Men,footwear,0.999
+18494,test_images/18494.jpg,footwear,Sports Shoes,White,Men,footwear,0.992
+53129,test_images/53129.jpg,footwear,Flats,Bronze,Women,footwear,1.0
+22276,test_images/22276.jpg,footwear,Heels,Black,Women,footwear,1.0
+35410,test_images/35410.jpg,footwear,Formal Shoes,Brown,Men,footwear,1.0
+24687,test_images/24687.jpg,footwear,Sandals,Tan,Men,footwear,1.0
+15254,test_images/15254.jpg,footwear,Casual Shoes,Red,Women,footwear,0.981
+9392,test_images/9392.jpg,footwear,Sports Shoes,White,Women,footwear,0.998
+11960,test_images/11960.jpg,footwear,Casual Shoes,Black,Men,footwear,1.0
+1833,test_images/1833.jpg,footwear,Sports Shoes,Black,Men,footwear,0.996
+42697,test_images/42697.jpg,footwear,Flats,Gold,Women,footwear,1.0
+59030,test_images/59030.jpg,footwear,Heels,Black,Women,footwear,1.0
+24685,test_images/24685.jpg,footwear,Formal Shoes,Black,Men,footwear,1.0
+39285,test_images/39285.jpg,footwear,Sandals,Black,Men,footwear,1.0
+12905,test_images/12905.jpg,footwear,Casual Shoes,Purple,Women,footwear,0.949
+42091,test_images/42091.jpg,footwear,Sports Shoes,Black,Women,footwear,0.995
+15249,test_images/15249.jpg,footwear,Casual Shoes,Black,Men,footwear,0.982
+4332,test_images/4332.jpg,footwear,Sports Shoes,Blue,Men,footwear,0.987
+47639,test_images/47639.jpg,footwear,Heels,Yellow,Women,footwear,1.0
+23795,test_images/23795.jpg,footwear,Flats,Black,Women,footwear,0.994
+11898,test_images/11898.jpg,footwear,Formal Shoes,Black,Men,footwear,1.0
+39818,test_images/39818.jpg,footwear,Sandals,Black,Men,footwear,1.0
+6638,test_images/6638.jpg,footwear,Casual Shoes,Black,Women,footwear,1.0
+13171,test_images/13171.jpg,footwear,Sports Shoes,Navy Blue,Women,footwear,0.998
+39278,test_images/39278.jpg,footwear,Casual Shoes,Brown,Men,footwear,1.0
+7222,test_images/7222.jpg,footwear,Sports Shoes,Black,Men,footwear,0.999
+35811,test_images/35811.jpg,footwear,Heels,Gold,Women,footwear,1.0
+47588,test_images/47588.jpg,footwear,Flats,Brown,Women,footwear,1.0
+7860,test_images/7860.jpg,footwear,Formal Shoes,Black,Men,footwear,1.0
+24689,test_images/24689.jpg,footwear,Sandals,Tan,Men,footwear,1.0
+22709,test_images/22709.jpg,footwear,Sports Shoes,White,Women,footwear,0.998
+4074,test_images/4074.jpg,footwear,Casual Shoes,Blue,Women,footwear,0.999
+2988,test_images/2988.jpg,footwear,Casual Shoes,Black,Men,footwear,0.997
