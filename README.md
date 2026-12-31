@@ -9,8 +9,8 @@ AI Wardrobe recognises clothes from photos, finds similar garments and plans sev
 | Member | Role |
 | --- | --- |
 | Ebaa Nsairat | Dataset and documentation |
-| TODO: name | Image classification |
-| TODO: name | Visual similarity |
+| Malak Salem | Image classification |
+| Aya Judeh | Visual similarity |
 | TODO: name | Outfit recommendation |
 | TODO: name | User interface |
 | TODO: name | Storage and integration |
